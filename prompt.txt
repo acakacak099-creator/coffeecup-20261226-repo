@@ -1,0 +1,3 @@
+Build a fresh make.fun bounty entry: one witty text message of at most 160
+characters from an empty desk mug at 3 PM begging for an afternoon refill,
+written by main.py to /output/entry.txt, with README badges and LICENSE.
